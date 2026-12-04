@@ -1,12 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 70" width="1200" height="70" role="img" aria-label="Thanks for stopping by">
-  <defs>
-    <clipPath id="card"><rect width="1200" height="70" rx="12"/></clipPath>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#1F2328" stroke-opacity="0.06"/></pattern>
-  </defs>
-  <g clip-path="url(#card)">
-    <rect width="1200" height="70" fill="#F7F3EA"/>
-    <rect width="1200" height="70" fill="url(#grid)"/>
-    <rect width="12" height="70" fill="#F2542D"/>
-    <text x="600" y="42" text-anchor="middle" font-family="'Cascadia Code','Fira Code',Consolas,monospace" font-size="16" fill="#3D4450">thanks for stopping by</text>
-  </g>
+  <rect x="0" y="14" width="1200" height="1" fill="#3D444D"/>
+  <rect x="560" y="12" width="80" height="5" rx="2.5" fill="#F2542D"/>
+  <text x="600" y="54" text-anchor="middle" font-family="'Cascadia Code','Fira Code',Consolas,monospace" font-size="17" fill="#C9D1D9">thanks for stopping by</text>
 </svg>

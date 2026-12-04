@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/laiba-atiq/"><img src="https://img.shields.io/badge/LinkedIn-F7F3EA?style=for-the-badge" alt="LinkedIn"/></a>
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-F7F3EA?style=for-the-badge" alt="Email"/></a>
+  <a href="mailto:laibatiq@gmail.com"><img src="https://img.shields.io/badge/Email-F7F3EA?style=for-the-badge" alt="Email"/></a>
   <img src="https://komarev.com/ghpvc/?username=Laiba-Atiq&style=for-the-badge&color=1F2328&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
