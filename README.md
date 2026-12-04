@@ -2,13 +2,13 @@
 <img src="./assets/header.svg" width="100%" alt="Laiba Atiq: Full-Stack & AI Developer"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=2DD4BF&center=true&vCenter=true&width=600&lines=Full-stack+web+applications;AI+tools+with+LLMs+and+RAG;Clean%2C+well-structured+backends;Always+learning+something+new" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=F2542D&center=true&vCenter=true&width=600&lines=Full-stack+web+applications;AI+tools+with+LLMs+and+RAG;Clean%2C+well-structured+backends;Always+learning+something+new" alt="Typing intro"/>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-1E293B?style=for-the-badge" alt="LinkedIn"/></a>
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=Laiba-Atiq&style=for-the-badge&color=0F766E&label=PROFILE+VIEWS" alt="Profile views"/>
+  <a href="https://www.linkedin.com/in/laiba-atiq/"><img src="https://img.shields.io/badge/LinkedIn-F7F3EA?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-F7F3EA?style=for-the-badge" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Laiba-Atiq&style=for-the-badge&color=1F2328&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
 ---
@@ -70,10 +70,10 @@ CS student at **FAST NUCES, Lahore**. I build full-stack web apps and AI-powered
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="60" title="Matplotlib" alt="Matplotlib"/>
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Groq_LLM_API-1E293B?style=for-the-badge" alt="Groq"/>
-  <img src="https://img.shields.io/badge/FAISS-1E293B?style=for-the-badge" alt="FAISS"/>
-  <img src="https://img.shields.io/badge/RAG-1E293B?style=for-the-badge" alt="RAG"/>
-  <img src="https://img.shields.io/badge/XGBoost-1E293B?style=for-the-badge" alt="XGBoost"/>
+  <img src="https://img.shields.io/badge/Groq_LLM_API-F7F3EA?style=for-the-badge" alt="Groq"/>
+  <img src="https://img.shields.io/badge/FAISS-F7F3EA?style=for-the-badge" alt="FAISS"/>
+  <img src="https://img.shields.io/badge/RAG-F7F3EA?style=for-the-badge" alt="RAG"/>
+  <img src="https://img.shields.io/badge/XGBoost-F7F3EA?style=for-the-badge" alt="XGBoost"/>
 </p>
 
 <h3 align="center">Tools & Platforms</h3>
@@ -124,7 +124,9 @@ My favourite projects are pinned below. Everything else is here:
 ## Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Laiba-Atiq&hide_current_streak=true&disable_animations=true&hide_border=true&background=0D1117&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF&sideLabels=CBD5E1&dates=64748B&currStreakNum=F1F5F9&sideNums=F1F5F9&stroke=1E293B" alt="GitHub streak"/>
+  <img width="36%" src="https://streak-stats.demolab.com?user=Laiba-Atiq&hide_current_streak=true&hide_longest_streak=true&card_width=300&disable_animations=true&background=0D1117&border=30363D&border_radius=10&card_height=150&sideLabels=8B949E&dates=6E7681&sideNums=E6EDF3" alt="Total contributions"/>
+  &nbsp;
+  <img width="36%" src="https://streak-stats.demolab.com?user=Laiba-Atiq&hide_current_streak=true&hide_total_contributions=true&card_width=300&disable_animations=true&background=0D1117&border=30363D&border_radius=10&card_height=150&sideLabels=8B949E&dates=6E7681&sideNums=E6EDF3" alt="Longest streak"/>
 </p>
 
 <!-- Snake: generated daily by .github/workflows/snake.yml into the `output` branch -->
